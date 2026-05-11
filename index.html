@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vall top up store</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css" />
+  <link rel="stylesheet" href="sytle.css" />
+</head>
+<body>
+
+  <div class="tp-wrap">
+
+    <div class="tp-header">
+      <img src="img/my.jpeg" id="gameImg">
+      <div>
+        <p class="tp-title" id="gameTitle">vall X Nika store</p>
+        <p class="tp-sub">Top Up Instan · Langsung Masuk</p>
+      </div>
+    </div>
+
+    <!-- PILIH GAME -->
+    <div class="tp-section">Pilih Game</div>
+    <div class="game-tabs" id="gameTabs">
+      <div class="game-tab active" data-game="ml" data-img="img/ml.jpg" data-title="Mobile Legends">Mobile Legends</div>
+      <div class="game-tab" data-game="ff" data-img="img/ff.jpg" data-title="Free Fire">Free Fire</div>
+      <div class="game-tab" data-game="pubg" data-img="img/pubg.jpg" data-title="PUBG Mobile">PUBG Mobile</div>
+      <div class="game-tab" data-game="genshin" data-img="img/genshin.jpg" data-title="Genshin Impact">Genshin Impact</div>
+      <div class="game-tab" data-game="cod" data-img="img/cod.jpg" data-title="Call of Duty">Call of Duty</div>
+    </div>
+
+    <!-- USER ID -->
+    <div class="tp-section">ID Pengguna</div>
+    <div class="zone-row">
+      <input class="tp-input" id="userId" placeholder="User ID" type="text" />
+      <input class="tp-input zone" id="zoneId" placeholder="Zone (opsional)" type="text" />
+    </div>
+
+    <!-- NOMINAL -->
+    <div class="tp-section" id="nomSection">Nominal Diamonds</div>
+    <div class="nominals" id="nominals">
+      <!-- diisi JS -->
+    </div>
+
+    <!-- METODE BAYAR -->
+    <div class="tp-section">Metode Pembayaran</div>
+    <div class="methods" id="methods">
+      <button class="method-btn selected" data-method="Dana">
+        <i class="ti ti-wallet"></i> DANA
+      </button>
+      <button class="method-btn" data-method="GoPay">
+        <i class="ti ti-wallet"></i> GoPay
+      </button>
+      <button class="method-btn" data-method="OVO">
+        <i class="ti ti-wallet"></i> OVO
+      </button>
+      <button class="method-btn" data-method="BCA">
+        <i class="ti ti-building-bank"></i> BCA
+      </button>
+      <button class="method-btn" data-method="Mandiri">
+        <i class="ti ti-building-bank"></i> Mandiri
+      </button>
+      <button class="method-btn" data-method="Alfamart">
+        <i class="ti ti-store"></i> Alfamart
+      </button>
+    </div>
+
+    <!-- RINGKASAN -->
+    <div class="summary-box" id="summaryBox" style="display:none;">
+      <div class="summary-row"><span>Game</span><span id="sSGame"></span></div>
+      <div class="summary-row"><span>User ID</span><span id="sSId">—</span></div>
+      <div class="summary-row"><span>Nominal</span><span id="sSNom"></span></div>
+      <div class="summary-row"><span>Metode</span><span id="sSMethod"></span></div>
+      <div class="summary-row"><span>Biaya Admin</span><span>Rp 1.000</span></div>
+      <div class="summary-row total">
+        <span>Total Bayar</span>
+        <span id="sSTotal"></span>
+      </div>
+    </div>
+
+    <!-- TOMBOL -->
+    <button class="cta-btn" id="ctaBtn" disabled>Pilih nominal dulu</button>
+
+  </div>
+
+  <!-- TOAST NOTIFIKASI -->
+  <div class="toast" id="toast"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>

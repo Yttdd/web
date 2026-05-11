@@ -1,0 +1,376 @@
+/* ============================================
+   Top Up Game — CSS
+   ============================================ */
+
+:root {
+  --purple: #7c3aed;
+  --purple-dark: #6d28d9;
+  --purple-light: #f5f0ff;
+  --bg: #f8f8f8;
+  --card: #ffffff;
+  --text: #111111;
+  --text-muted: #888888;
+  --border: #e2e2e2;
+  --border-hover: #7c3aed;
+  --admin-bg: #1a1a2e;
+  --radius: 10px;
+  --radius-lg: 14px;
+  --font-main: 'Syne', sans-serif;
+  --font-mono: 'DM Mono', monospace;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-main);
+  background: var(--bg);
+  color: var(--text);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 2rem 1rem 4rem;
+}
+
+/* ============================================
+   WRAPPER
+   ============================================ */
+.tp-wrap {
+  width: 100%;
+  max-width: 560px;
+}
+
+/* ============================================
+   HEADER
+   ============================================ */
+.tp-header img{
+   width:50px;
+   height:50px;
+   object-fit:cover;
+   border-radius:15px;
+}
+
+.tp-icon {
+  width: 70px;
+  height: 70px;
+  border-radius: 20px;
+  background-size: contain;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-color: var(--admin-bg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.7rem;
+  flex-shrink: 0;
+}
+
+.tp-title {
+  font-size: 22px;
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+.tp-sub {
+  font-size: 13px;
+  color: var(--text-muted);
+  font-family: var(--font-mono);
+  margin-top: 3px;
+}
+
+/* ============================================
+   SECTION LABEL
+   ============================================ */
+.tp-section {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  margin: 1.4rem 0 0.6rem;
+}
+
+/* ============================================
+   INPUT
+   ============================================ */
+.tp-input {
+  width: 100%;
+  padding: 11px 14px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  font-family: var(--font-mono);
+  font-size: 14px;
+  background: var(--card);
+  color: var(--text);
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.tp-input:focus {
+  border-color: var(--purple);
+}
+
+.zone-row {
+  display: flex;
+  gap: 8px;
+}
+
+.zone-row .tp-input:first-child {
+  flex: 1;
+}
+
+.zone-row .zone {
+  flex: 1.5;
+}
+
+/* ============================================
+   GAME TABS
+   ============================================ */
+.game-tabs {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.game-tab {
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 7px 13px;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 700;
+  background: var(--card);
+  color: var(--text-muted);
+  transition: all 0.15s;
+  user-select: none;
+}
+
+.game-tab:hover {
+  border-color: var(--purple);
+  color: var(--purple);
+}
+
+.game-tab.active {
+  border: 2px solid var(--purple);
+  background: var(--purple-light);
+  color: var(--purple);
+}
+
+/* ============================================
+   NOMINALS GRID
+   ============================================ */
+.nominals {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+}
+
+.nom-card {
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 12px 10px 10px;
+  cursor: pointer;
+  transition: all 0.18s;
+  background: var(--card);
+  position: relative;
+}
+
+.nom-card:hover {
+  border-color: var(--purple);
+}
+
+.nom-card.selected {
+  border: 2px solid var(--purple);
+  background: var(--purple-light);
+}
+
+.nom-card.selected .nom-gem {
+  color: var(--purple);
+}
+
+.nom-gem {
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--text);
+  line-height: 1.2;
+}
+
+.nom-unit {
+  font-size: 11px;
+  font-weight: 400;
+  color: var(--text-muted);
+}
+
+.nom-price {
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--text);
+  margin-top: 7px;
+  font-family: var(--font-mono);
+}
+
+.nom-badge {
+  position: absolute;
+  top: -9px;
+  right: 7px;
+  background: var(--purple);
+  color: #fff;
+  font-size: 10px;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 20px;
+}
+
+/* ============================================
+   METODE BAYAR
+   ============================================ */
+.methods {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.method-btn {
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 9px 15px;
+  cursor: pointer;
+  background: var(--card);
+  color: var(--text);
+  font-family: var(--font-main);
+  font-size: 13px;
+  font-weight: 600;
+  transition: all 0.18s;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.method-btn i {
+  font-size: 16px;
+}
+
+.method-btn:hover {
+  border-color: var(--purple);
+}
+
+.method-btn.selected {
+  border: 2px solid var(--purple);
+  background: var(--purple-light);
+  color: var(--purple);
+}
+
+/* ============================================
+   SUMMARY BOX
+   ============================================ */
+.summary-box {
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 14px 16px;
+  margin-top: 1.2rem;
+  background: var(--bg);
+}
+
+.summary-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+  padding: 4px 0;
+  color: var(--text-muted);
+}
+
+.summary-row span:last-child {
+  color: var(--text);
+  font-weight: 600;
+  font-family: var(--font-mono);
+}
+
+.summary-row.total {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--text);
+  border-top: 1px solid var(--border);
+  margin-top: 8px;
+  padding-top: 10px;
+}
+
+.summary-row.total span:last-child {
+  color: var(--purple);
+  font-size: 16px;
+}
+
+/* ============================================
+   TOMBOL BAYAR
+   ============================================ */
+.cta-btn {
+  width: 100%;
+  margin-top: 1rem;
+  padding: 14px;
+  border: none;
+  border-radius: var(--radius-lg);
+  background: var(--purple);
+  color: #fff;
+  font-family: var(--font-main);
+  font-size: 15px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+  letter-spacing: 0.02em;
+}
+
+.cta-btn:hover:not(:disabled) {
+  background: var(--purple-dark);
+  transform: translateY(-1px);
+}
+
+.cta-btn:disabled {
+  background: var(--border);
+  color: var(--text-muted);
+  cursor: not-allowed;
+}
+
+/* ============================================
+   TOAST NOTIFIKASI
+   ============================================ */
+.toast {
+  position: fixed;
+  bottom: 1.5rem;
+  left: 50%;
+  transform: translateX(-50%) translateY(80px);
+  background: var(--admin-bg);
+  color: #fff;
+  padding: 11px 22px;
+  border-radius: 30px;
+  font-size: 13px;
+  font-weight: 600;
+  font-family: var(--font-main);
+  transition: transform 0.35s cubic-bezier(0.34, 1.56, 0.64, 1);
+  z-index: 9999;
+  white-space: nowrap;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.2);
+}
+
+.toast.show {
+  transform: translateX(-50%) translateY(0);
+}
+
+/* ============================================
+   RESPONSIVE
+   ============================================ */
+@media (max-width: 480px) {
+  .nominals {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .zone-row {
+    flex-direction: column;
+  }
+
+  .methods {
+    gap: 6px;
+  }
+}
